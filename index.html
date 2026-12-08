@@ -1524,9 +1524,51 @@
   .handout .slide { break-after:page; break-inside:avoid; margin:0; }
   .handout .slide:last-of-type {break-after:auto;}
 }
+
+.title-slide .cover-description {
+  position: absolute;
+  top: 72%;
+  right: 70px;
+  left: 70px;
+  margin: 0;
+  color: var(--paper);
+  font-size: 23px;
+  text-align: center;
+}
+
+.close-slide .platform-links {
+  position: absolute;
+  right: 45px;
+  bottom: 4%;
+  left: 45px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 21px;
+  font: 16px/1.4 'PT Mono', monospace;
+}
+
+.close-slide .platform-links a {
+  white-space: nowrap;
+}
+
+@media screen and (max-width: 1040px) {
+  .handout .cover-slide .cover-description {
+    font-size: clamp(17px, 2.2vw, 23px);
+  }
+
+  .handout .close-slide .platform-links {
+    position: static;
+    margin: 22px auto 0;
+    gap: 9px 15px;
+    font-size: clamp(14px, 2vw, 16px);
+  }
+}
 </style></head><body class="shower handout"><section class="slide title-slide cover-slide clear" id="cover" data-layout="shout" data-seconds="14" aria-label="Weekend Talk">
     <h2 class="shout shrink">Weekend Talk</h2>
-    <p class="cover-subtitle">Партнёрство на 2027 год</p><p class="cover-author">IT-подкаст Андрея Смирнова</p>
+    <p class="cover-subtitle">Партнёрство на 2027 год</p>
+    <p class="cover-description">Интервью с инженерами, руководителями и основателями IT-компаний о карьере, управлении командами и жизни вне работы.</p>
+    <p class="cover-author">Андрей Смирнов</p>
   </section>
 
   <section class="slide " id="audience" data-layout="list" data-seconds="30" aria-label="Аудитория">
@@ -1602,6 +1644,15 @@
     <p class="contact-line">Расскажите о задаче и сроках. Предложу формат, цену и даты.</p>
     <p class="contact-link"><a class="contact-button" href="https://t.me/sandark?text=%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B9%2C%20%D0%BF%D1%80%D0%B8%D0%B2%D0%B5%D1%82%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B2%20Weekend%20Talk.%0A%D0%97%D0%B0%D0%B4%D0%B0%D1%87%D0%B0%3A%20%0A%D0%96%D0%B5%D0%BB%D0%B0%D0%B5%D0%BC%D1%8B%D0%B9%20%D1%81%D1%80%D0%BE%D0%BA%3A%20" target="_blank" rel="noopener">Получить предложение</a>
       <a class="contact-handle" href="https://t.me/sandark" target="_blank" rel="noopener">@sandark</a></p>
+    <nav class="platform-links" aria-label="Площадки и соцсети Weekend Talk">
+      <a href="https://pc.st/1233996390" target="_blank" rel="noopener">Аудио</a>
+      <a href="https://www.youtube.com/@itweekendtalk" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://vk.ru/itweekendtalk" target="_blank" rel="noopener">ВКонтакте и видео</a>
+      <a href="https://t.me/itsmirnov" target="_blank" rel="noopener">Telegram-канал</a>
+      <a href="https://x.com/frontendweekend" target="_blank" rel="noopener">X подкаста</a>
+      <a href="https://x.com/sandark7" target="_blank" rel="noopener">X Андрея</a>
+      <a href="https://boosty.to/sandark" target="_blank" rel="noopener">Boosty</a>
+    </nav>
   </section>
 <script>document.querySelectorAll('audio').forEach(player => player.addEventListener('play', () => {
   document.querySelectorAll('audio').forEach(other => { if (other !== player) other.pause(); });
